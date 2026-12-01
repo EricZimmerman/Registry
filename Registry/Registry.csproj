@@ -23,7 +23,7 @@
 
     <ItemGroup>
         <InternalsVisibleTo Include="Registry.Test" />
-        <PackageReference Include="Serilog" Version="4.4.0" />
+        <PackageReference Include="Serilog" Version="4.4.1" />
         <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.15" />
 
 
